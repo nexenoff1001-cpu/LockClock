@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Часы на экране</string>
+    <string name="main_title">Часы на экране блокировки</string>
+    <string name="main_desc">Нажмите «Старт» — приложение можно закрыть, часы будут появляться при включении экрана. Нажатие на часы закрывает их.</string>
+    <string name="start">Старт</string>
+    <string name="open_settings">Открыть настройки</string>
+    <string name="stop">Остановить</string>
+    <string name="status_on">Статус: работает</string>
+    <string name="status_off">Статус: остановлено</string>
+    <string name="started">Готово! Теперь можно закрыть приложение</string>
+    <string name="stopped">Остановлено</string>
+    <string name="need_overlay">Разрешите «Поверх других окон» и вернитесь назад</string>
+    <string name="notif_text">Часы на экране блокировки включены</string>
+    <string name="clock_size">Размер часов</string>
+    <string name="preview">Предварительный просмотр</string>
+    <string name="brightness">Яркость экрана</string>
+    <string name="show_date">Показывать дату</string>
+    <string name="keep_on">Не гасить экран, пока открыты часы</string>
+    <string name="only_charging">Только при зарядке</string>
+    <string name="orientation">Ориентация экрана</string>
+    <string name="o_auto">Авто</string>
+    <string name="o_portrait">Вертикально</string>
+    <string name="o_landscape">Горизонтально</string>
+    <string name="done">Готово</string>
+</resources>
